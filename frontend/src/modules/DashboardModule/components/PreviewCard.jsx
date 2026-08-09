@@ -94,6 +94,7 @@ export default function PreviewCard({
   statistics = defaultStatistics,
   isLoading = false,
   entity = 'invoice',
+  colSpan = 12,
 }) {
   const statisticsMap = useMemo(() => {
     if (entity === 'invoice') {
@@ -124,8 +125,8 @@ export default function PreviewCard({
       className="gutter-row"
       xs={{ span: 24 }}
       sm={{ span: 24 }}
-      md={{ span: 12 }}
-      lg={{ span: 12 }}
+      md={{ span: colSpan }}
+      lg={{ span: colSpan }}
     >
       <div className="pad20">
         <h3

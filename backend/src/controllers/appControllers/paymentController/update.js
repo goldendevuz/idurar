@@ -49,7 +49,6 @@ const update = async (req, res) => {
     number: req.body.number,
     date: req.body.date,
     amount: req.body.amount,
-    paymentMode: req.body.paymentMode,
     ref: req.body.ref,
     description: req.body.description,
     updated: updatedDate,

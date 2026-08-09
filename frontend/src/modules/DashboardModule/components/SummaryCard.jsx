@@ -3,7 +3,14 @@ import { useMoney } from '@/settings';
 import { selectMoneyFormat } from '@/redux/settings/selectors';
 import { useSelector } from 'react-redux';
 
-export default function AnalyticSummaryCard({ title, tagColor, data, prefix, isLoading = false }) {
+export default function AnalyticSummaryCard({
+  title,
+  tagColor,
+  data,
+  prefix,
+  isLoading = false,
+  colSpan = 6,
+}) {
   const { moneyFormatter } = useMoney();
   const money_format_settings = useSelector(selectMoneyFormat);
   return (
@@ -12,7 +19,7 @@ export default function AnalyticSummaryCard({ title, tagColor, data, prefix, isL
       xs={{ span: 24 }}
       sm={{ span: 12 }}
       md={{ span: 12 }}
-      lg={{ span: 6 }}
+      lg={{ span: colSpan }}
     >
       <div
         className="whiteBox shadow"
